@@ -51,9 +51,9 @@ useSeoMeta({
             </p>
 
             <p class="text-slate-600 mb-4 pl-4 border-l-2 border-brand-gold">
-              Gérald Francois, résidant 11 rue de la gare, 80360 Guillemont, de
-              nationalité Française (France), né(e) le 30/11/1994, inscrite au
-              R.C.S. de AMIENS sous le numéro 994 074 458 R.C.S. Amiens,
+              Gérald François, entrepreneur individuel, 11 rue de la Gare, 80360
+              Guillemont, inscrit au R.C.S. d'Amiens sous le numéro 994 074 458 R.C.S. Amiens,
+              SIRET : 994 074 458 00021.
             </p>
 
 
